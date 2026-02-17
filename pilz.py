@@ -10,7 +10,7 @@ st.write("Lade ein Bild hoch und die KI sagt dir, ob es ein Fliegenpilz oder Pfi
 # Modell laden
 @st.cache_resource
 def load_model():
-    model = tf.keras.models.load_model("pilz_model.h5")
+    model = tf.keras.models.load_model("keras_model.h5")
     return model
 
 model = load_model()
